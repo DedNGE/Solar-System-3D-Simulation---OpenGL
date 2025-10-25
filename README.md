@@ -41,7 +41,25 @@ O Key: Toggle orbit visibility
 ESC: Exit application
 
 🪐 Celestial Bodies
-| First Header  | Second Header |
-| ------------- | ------------- |
-| Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  |
+| Body  | Orbit Radius	 | Orbit Speed | Rotation Speed | Scale |
+| ------------- | ------------- | ------------ | ------------- | ------------- |
+| Sun  | 0.0 | 0.0 | 0.5 | 5.0 |
+| Earth  | 15.0 | 0.7 | 1.5 | 1.5 |
+| Moon  | 3.0 | 2.0 | 0.5 | 0.4 |
+| Mars  | 22.0 | 0.5 | 1.2 | 1.2 |
+| Phobos  | 1.5 | 3.0 | 1.0 | 0.3 |
+| Deimos  | 2.5 | 2.0 | 0.8 | 0.2 |
+| Saturn  | 30.0 | 0.3 | 1.0 | 2.5 |
+
+🛠️ Technologies Used
+OpenGL 3.3 - Graphics API
+GLFW - Window and input management
+GLAD - OpenGL function loading
+GLM - Mathematics library
+stb_image - Texture loading
+
+📄 License
+This project uses textures from NASA under their open data policy. Code is available under MIT License.
+
+👨‍💻 Author
+Developed as a computer graphics course project demonstrating 3D programming concepts and OpenGL proficiency.
